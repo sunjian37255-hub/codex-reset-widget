@@ -1,5 +1,7 @@
 # Codex 重置监控桌面小组件
 
+[![构建 Android APK](https://github.com/sunjian37255-hub/codex-reset-widget/actions/workflows/build-apk.yml/badge.svg)](https://github.com/sunjian37255-hub/codex-reset-widget/actions/workflows/build-apk.yml)
+
 [English](README.md)
 
 一个轻量、多语言的 Android 桌面小组件，用于读取 Codex Runway 社区站点公开的额度重置信号。
@@ -35,7 +37,7 @@
 
 ## 安装
 
-从 GitHub Releases 下载 APK 并安装，然后：
+从 GitHub Release 或成功的 Actions 构建中下载 APK 并安装，然后：
 
 1. 打开 **Codex 重置监控**，点击 **添加到桌面**；或
 2. 长按桌面空白处，从小组件列表中添加。
@@ -71,10 +73,13 @@ ANDROID_KEY_ALIAS
 ANDROID_KEY_PASSWORD
 ```
 
-然后执行：
+GitHub Release 工作流需要配置以下仓库 Secrets：
 
-```bash
-gradle :app:assembleRelease
+```text
+ANDROID_KEYSTORE_BASE64
+ANDROID_KEYSTORE_PASSWORD
+ANDROID_KEY_ALIAS
+ANDROID_KEY_PASSWORD
 ```
 
 不要把签名文件或密码提交到公开仓库。
