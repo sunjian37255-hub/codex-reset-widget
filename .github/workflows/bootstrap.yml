@@ -29,7 +29,22 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          cat .github/bootstrap/source.part* > /tmp/source.b64
+          cat \
+            .github/bootstrap/source.part00 \
+            .github/bootstrap/source.part01a \
+            .github/bootstrap/source.part01b \
+            .github/bootstrap/source.part02 \
+            .github/bootstrap/source.part03 \
+            .github/bootstrap/source.part04 \
+            .github/bootstrap/source.part05 \
+            .github/bootstrap/source.part06 \
+            .github/bootstrap/source.part07 \
+            .github/bootstrap/source.part08 \
+            .github/bootstrap/source.part09a \
+            .github/bootstrap/source.part09b \
+            .github/bootstrap/source.part10 \
+            .github/bootstrap/source.part11 \
+            > /tmp/source.b64
           base64 --decode /tmp/source.b64 > /tmp/source.tar.gz
           gzip -t /tmp/source.tar.gz
           rm -rf /tmp/source
