@@ -1,12 +1,6 @@
 name: Bootstrap repository
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '.github/bootstrap/**'
-      - '.github/workflows/bootstrap.yml'
   pull_request:
     branches:
       - main
@@ -25,7 +19,7 @@ jobs:
         with:
           ref: main
 
-      - name: Restore source tree
+      - name: Restore source tree without workflow files
         shell: bash
         run: |
           set -euo pipefail
@@ -52,6 +46,7 @@ jobs:
           tar -xzf /tmp/source.tar.gz -C /tmp/source
           find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp -a /tmp/source/. .
+          rm -rf .github/workflows
 
       - name: Commit source
         shell: bash
