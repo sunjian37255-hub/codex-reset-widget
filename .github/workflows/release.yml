@@ -28,9 +28,6 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Install Android SDK 35
-        run: yes | sdkmanager "platforms;android-35" "build-tools;35.0.0" >/dev/null
-
       - name: Restore signing keystore
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -52,7 +49,7 @@ jobs:
         run: |
           APK="app/build/outputs/apk/release/app-release.apk"
           test -f "$APK"
-          apksigner verify --verbose --print-certs "$APK"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK"
           cp "$APK" "CodexResetWidget-${TAG_NAME}.apk"
           sha256sum "CodexResetWidget-${TAG_NAME}.apk" > "CodexResetWidget-${TAG_NAME}.apk.sha256"
 
