@@ -1,5 +1,7 @@
 # Codex Reset Widget
 
+[![Build Android APK](https://github.com/sunjian37255-hub/codex-reset-widget/actions/workflows/build-apk.yml/badge.svg)](https://github.com/sunjian37255-hub/codex-reset-widget/actions/workflows/build-apk.yml)
+
 [简体中文](README.zh-CN.md)
 
 A lightweight, multilingual Android home-screen widget for the public reset signals published by the Codex Runway community site.
