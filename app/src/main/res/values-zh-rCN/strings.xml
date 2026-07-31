@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Codex 重置监控</string>
+    <string name="widget_description">每 30 分钟读取 Codex Runway 重置信号，并支持点击立即刷新</string>
+    <string name="widget_refresh">↻ 刷新</string>
+    <string name="main_description">桌面小组件每 30 分钟读取 Codex Runway 的公开 JSON 数据。点击“刷新”可立即更新，断网时保留上次成功结果。</string>
+    <string name="add_to_home">添加到桌面</string>
+    <string name="refresh_all_widgets">立即刷新所有小组件</string>
+    <string name="refresh_requested">已请求刷新</string>
+    <string name="open_source_site">打开数据源网站</string>
+    <string name="main_note">数据来自非官方社区站点，仅作为额度重置信号参考。系统省电策略可能让自动刷新略有延迟。</string>
+    <string name="pin_manual_legacy">请长按桌面空白处，从小组件列表中添加。</string>
+    <string name="pin_not_supported">当前桌面不支持自动添加，请从小组件列表手动添加。</string>
+    <string name="pin_request_failed">未能打开添加面板，请从桌面小组件列表添加。</string>
+    <string name="status_source_connection_failed">连接数据源失败</string>
+    <string name="status_no_data">尚未获取数据</string>
+    <string name="placeholder_value">--</string>
+    <string name="detail_unofficial_signal">Codex Runway 非官方公开信号</string>
+    <string name="footer_refresh_failed_tap">刷新失败 · 点击重试</string>
+    <string name="footer_tap_to_fetch">点击刷新获取数据</string>
+    <string name="status_source_abnormal">监测源状态异常</string>
+    <string name="primary_data_delayed">数据可能延迟</string>
+    <string name="detail_open_site_to_verify">可点击主体打开原网站核对</string>
+    <string name="status_reset_scheduled">已安排重置</string>
+    <string name="detail_local_time">%1$s · 手机本地时间</string>
+    <string name="status_waiting_confirmation">等待重置确认</string>
+    <string name="primary_scheduled_time_reached">计划时间已到</string>
+    <string name="detail_no_completion_signal">%1$s · 尚无完成信号</string>
+    <string name="status_reset_today">今天已重置</string>
+    <string name="detail_confirmed_local_time">公开信号已确认 · 手机本地时间</string>
+    <string name="status_limit_increase">发现额度上调信号</string>
+    <string name="primary_not_reset">不是重置</string>
+    <string name="detail_published_at">发布于 %1$s</string>
+    <string name="detail_latest_signal">最近信号 %1$s</string>
+    <string name="detail_no_public_signal">监测窗口内暂无公开信号</string>
+    <string name="status_no_new_reset">暂无新重置信号</string>
+    <string name="primary_keep_watching">继续观察</string>
+    <string name="status_parse_failed">数据解析失败</string>
+    <string name="primary_tap_to_retry">点击重试</string>
+    <string name="detail_api_may_have_changed">接口格式可能已经变化</string>
+    <string name="footer_last_fetch">上次获取 %1$s</string>
+    <string name="footer_no_cache">无可用缓存</string>
+    <string name="footer_refresh_failed_last_success">刷新失败 · 上次成功 %1$s</string>
+    <string name="footer_auto_refresh">每 30 分钟自动刷新</string>
+    <string name="footer_source_update">源更新 %1$s · 每 30 分钟</string>
+    <string name="footer_source_update_stale">源更新 %1$s · 数据可能过期</string>
+    <string name="footer_refreshing">正在刷新…</string>
+    <string name="countdown_imminent">即将到点</string>
+    <string name="countdown_two_units">%1$s %2$s</string>
+    <string name="widget_status_placeholder">正在读取信号</string>
+    <string name="widget_detail_placeholder">等待公开数据</string>
+    <string name="widget_footer_placeholder">每 30 分钟自动刷新</string>
+    <plurals name="unit_day">
+        <item quantity="other">%d天</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="other">%d小时</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="other">%d分</item>
+    </plurals>
+</resources>

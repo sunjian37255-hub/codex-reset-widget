@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widget de réinitialisation Codex</string>
+    <string name="widget_description">Vérifie les signaux de réinitialisation Codex Runway toutes les 30 minutes avec actualisation au toucher</string>
+    <string name="widget_refresh">↻ Actualiser</string>
+    <string name="main_description">Ce widget d’écran d’accueil lit le JSON public de Codex Runway toutes les 30 minutes. Touchez Actualiser pour une mise à jour immédiate ; le dernier résultat valide reste disponible hors connexion.</string>
+    <string name="add_to_home">Ajouter à l’écran d’accueil</string>
+    <string name="refresh_all_widgets">Actualiser tous les widgets</string>
+    <string name="refresh_requested">Actualisation demandée</string>
+    <string name="open_source_site">Ouvrir le site source</string>
+    <string name="main_note">Les données proviennent d’un site communautaire non officiel et servent uniquement de référence. L’économie d’énergie Android peut retarder les actualisations automatiques.</string>
+    <string name="pin_manual_legacy">Appuyez longuement sur une zone vide de l’écran d’accueil, puis ajoutez le widget depuis la liste.</string>
+    <string name="pin_not_supported">Ce lanceur ne permet pas l’ajout automatique. Ajoutez le widget manuellement depuis la liste.</string>
+    <string name="pin_request_failed">Impossible d’ouvrir le panneau d’ajout. Ajoutez le widget manuellement depuis la liste.</string>
+    <string name="status_source_connection_failed">Source de données inaccessible</string>
+    <string name="status_no_data">Aucune donnée pour l’instant</string>
+    <string name="placeholder_value">--</string>
+    <string name="detail_unofficial_signal">Signal public non officiel de Codex Runway</string>
+    <string name="footer_refresh_failed_tap">Échec de l’actualisation · Touchez pour réessayer</string>
+    <string name="footer_tap_to_fetch">Touchez Actualiser pour récupérer les données</string>
+    <string name="status_source_abnormal">Problème de source</string>
+    <string name="primary_data_delayed">Les données peuvent être retardées</string>
+    <string name="detail_open_site_to_verify">Touchez le widget pour vérifier le site source</string>
+    <string name="status_reset_scheduled">Réinitialisation programmée</string>
+    <string name="detail_local_time">%1$s · Heure locale</string>
+    <string name="status_waiting_confirmation">En attente de confirmation</string>
+    <string name="primary_scheduled_time_reached">Heure prévue atteinte</string>
+    <string name="detail_no_completion_signal">%1$s · Aucun signal de fin</string>
+    <string name="status_reset_today">Réinitialisation effectuée aujourd’hui</string>
+    <string name="detail_confirmed_local_time">Signal public confirmé · Heure locale</string>
+    <string name="status_limit_increase">Signal d’augmentation de limite</string>
+    <string name="primary_not_reset">Ce n’est pas une réinitialisation</string>
+    <string name="detail_published_at">Publié %1$s</string>
+    <string name="detail_latest_signal">Dernier signal %1$s</string>
+    <string name="detail_no_public_signal">Aucun signal public dans la fenêtre de surveillance</string>
+    <string name="status_no_new_reset">Aucun nouveau signal de réinitialisation</string>
+    <string name="primary_keep_watching">Continuer la surveillance</string>
+    <string name="status_parse_failed">Échec de l’analyse des données</string>
+    <string name="primary_tap_to_retry">Touchez pour réessayer</string>
+    <string name="detail_api_may_have_changed">Le format de l’API a peut-être changé</string>
+    <string name="footer_last_fetch">Dernière récupération %1$s</string>
+    <string name="footer_no_cache">Aucune donnée en cache</string>
+    <string name="footer_refresh_failed_last_success">Échec de l’actualisation · Dernier succès %1$s</string>
+    <string name="footer_auto_refresh">Actualisation automatique toutes les 30 minutes</string>
+    <string name="footer_source_update">Source mise à jour %1$s · Toutes les 30 min</string>
+    <string name="footer_source_update_stale">Source mise à jour %1$s · Données peut-être obsolètes</string>
+    <string name="footer_refreshing">Actualisation…</string>
+    <string name="countdown_imminent">Imminent</string>
+    <string name="countdown_two_units">%1$s %2$s</string>
+    <string name="widget_status_placeholder">Lecture du signal</string>
+    <string name="widget_detail_placeholder">En attente de données publiques</string>
+    <string name="widget_footer_placeholder">Actualisation toutes les 30 minutes</string>
+    <plurals name="unit_day">
+        <item quantity="one">%d jour</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="one">%d heure</item>
+        <item quantity="other">%d heures</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+</resources>

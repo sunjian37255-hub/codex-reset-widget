@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Codex Reset Widget</string>
+    <string name="widget_description">Checks Codex Runway reset signals every 30 minutes with tap-to-refresh support</string>
+    <string name="widget_refresh">↻ Refresh</string>
+    <string name="main_description">This home-screen widget reads the public Codex Runway JSON feed every 30 minutes. Tap Refresh for an immediate update; the last successful result remains available offline.</string>
+    <string name="add_to_home">Add to home screen</string>
+    <string name="refresh_all_widgets">Refresh all widgets now</string>
+    <string name="refresh_requested">Refresh requested</string>
+    <string name="open_source_site">Open data source website</string>
+    <string name="main_note">Data comes from an unofficial community site and is only a reference signal. Android battery optimization may delay automatic refreshes.</string>
+    <string name="pin_manual_legacy">Long-press an empty area on the home screen and add the widget from the widget list.</string>
+    <string name="pin_not_supported">This launcher cannot add widgets automatically. Add it manually from the widget list.</string>
+    <string name="pin_request_failed">Could not open the add-widget panel. Add it manually from the widget list.</string>
+    <string name="status_source_connection_failed">Cannot reach data source</string>
+    <string name="status_no_data">No data yet</string>
+    <string name="placeholder_value">--</string>
+    <string name="detail_unofficial_signal">Unofficial Codex Runway public signal</string>
+    <string name="footer_refresh_failed_tap">Refresh failed · Tap to retry</string>
+    <string name="footer_tap_to_fetch">Tap Refresh to fetch data</string>
+    <string name="status_source_abnormal">Monitoring source issue</string>
+    <string name="primary_data_delayed">Data may be delayed</string>
+    <string name="detail_open_site_to_verify">Tap the widget to verify on the source site</string>
+    <string name="status_reset_scheduled">Reset scheduled</string>
+    <string name="detail_local_time">%1$s · Local time</string>
+    <string name="status_waiting_confirmation">Waiting for confirmation</string>
+    <string name="primary_scheduled_time_reached">Scheduled time reached</string>
+    <string name="detail_no_completion_signal">%1$s · No completion signal yet</string>
+    <string name="status_reset_today">Reset completed today</string>
+    <string name="detail_confirmed_local_time">Public signal confirmed · Local time</string>
+    <string name="status_limit_increase">Limit increase signal</string>
+    <string name="primary_not_reset">Not a reset</string>
+    <string name="detail_published_at">Published %1$s</string>
+    <string name="detail_latest_signal">Latest signal %1$s</string>
+    <string name="detail_no_public_signal">No public signal in the monitoring window</string>
+    <string name="status_no_new_reset">No new reset signal</string>
+    <string name="primary_keep_watching">Keep watching</string>
+    <string name="status_parse_failed">Data parsing failed</string>
+    <string name="primary_tap_to_retry">Tap to retry</string>
+    <string name="detail_api_may_have_changed">The API format may have changed</string>
+    <string name="footer_last_fetch">Last fetch %1$s</string>
+    <string name="footer_no_cache">No cached data</string>
+    <string name="footer_refresh_failed_last_success">Refresh failed · Last success %1$s</string>
+    <string name="footer_auto_refresh">Auto-refresh every 30 minutes</string>
+    <string name="footer_source_update">Source updated %1$s · Every 30 min</string>
+    <string name="footer_source_update_stale">Source updated %1$s · Data may be stale</string>
+    <string name="footer_refreshing">Refreshing…</string>
+    <string name="countdown_imminent">Any moment</string>
+    <string name="countdown_two_units">%1$s %2$s</string>
+    <string name="widget_status_placeholder">Reading signal</string>
+    <string name="widget_detail_placeholder">Waiting for public data</string>
+    <string name="widget_footer_placeholder">Auto-refresh every 30 minutes</string>
+    <plurals name="unit_day">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+</resources>

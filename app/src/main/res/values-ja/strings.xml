@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Codex リセットウィジェット</string>
+    <string name="widget_description">Codex Runway のリセット情報を30分ごとに確認し、タップで即時更新できます</string>
+    <string name="widget_refresh">↻ 更新</string>
+    <string name="main_description">ホーム画面ウィジェットは、Codex Runway の公開 JSON を30分ごとに取得します。「更新」をタップするとすぐに更新し、オフライン時も前回の成功結果を保持します。</string>
+    <string name="add_to_home">ホーム画面に追加</string>
+    <string name="refresh_all_widgets">すべてのウィジェットを今すぐ更新</string>
+    <string name="refresh_requested">更新を開始しました</string>
+    <string name="open_source_site">データ元サイトを開く</string>
+    <string name="main_note">データは非公式コミュニティサイトの参考情報です。Android の省電力機能により自動更新が遅れる場合があります。</string>
+    <string name="pin_manual_legacy">ホーム画面の空白部分を長押しし、ウィジェット一覧から追加してください。</string>
+    <string name="pin_not_supported">このランチャーは自動追加に対応していません。ウィジェット一覧から手動で追加してください。</string>
+    <string name="pin_request_failed">追加画面を開けませんでした。ウィジェット一覧から手動で追加してください。</string>
+    <string name="status_source_connection_failed">データ元に接続できません</string>
+    <string name="status_no_data">データ未取得</string>
+    <string name="placeholder_value">--</string>
+    <string name="detail_unofficial_signal">Codex Runway の非公式公開情報</string>
+    <string name="footer_refresh_failed_tap">更新失敗 · タップして再試行</string>
+    <string name="footer_tap_to_fetch">更新をタップして取得</string>
+    <string name="status_source_abnormal">監視元に問題があります</string>
+    <string name="primary_data_delayed">データが遅延している可能性</string>
+    <string name="detail_open_site_to_verify">ウィジェットをタップして元サイトを確認</string>
+    <string name="status_reset_scheduled">リセット予定あり</string>
+    <string name="detail_local_time">%1$s · 現地時刻</string>
+    <string name="status_waiting_confirmation">確認待ち</string>
+    <string name="primary_scheduled_time_reached">予定時刻を経過</string>
+    <string name="detail_no_completion_signal">%1$s · 完了情報はまだありません</string>
+    <string name="status_reset_today">本日リセット済み</string>
+    <string name="detail_confirmed_local_time">公開情報で確認済み · 現地時刻</string>
+    <string name="status_limit_increase">上限引き上げ情報</string>
+    <string name="primary_not_reset">リセットではありません</string>
+    <string name="detail_published_at">%1$s に公開</string>
+    <string name="detail_latest_signal">最新情報 %1$s</string>
+    <string name="detail_no_public_signal">監視期間内に公開情報なし</string>
+    <string name="status_no_new_reset">新しいリセット情報なし</string>
+    <string name="primary_keep_watching">引き続き監視</string>
+    <string name="status_parse_failed">データ解析に失敗</string>
+    <string name="primary_tap_to_retry">タップして再試行</string>
+    <string name="detail_api_may_have_changed">API 形式が変更された可能性</string>
+    <string name="footer_last_fetch">前回取得 %1$s</string>
+    <string name="footer_no_cache">キャッシュなし</string>
+    <string name="footer_refresh_failed_last_success">更新失敗 · 前回成功 %1$s</string>
+    <string name="footer_auto_refresh">30分ごとに自動更新</string>
+    <string name="footer_source_update">元データ更新 %1$s · 30分ごと</string>
+    <string name="footer_source_update_stale">元データ更新 %1$s · 古い可能性</string>
+    <string name="footer_refreshing">更新中…</string>
+    <string name="countdown_imminent">まもなく</string>
+    <string name="countdown_two_units">%1$s %2$s</string>
+    <string name="widget_status_placeholder">情報を取得中</string>
+    <string name="widget_detail_placeholder">公開データを待機中</string>
+    <string name="widget_footer_placeholder">30分ごとに自動更新</string>
+    <plurals name="unit_day">
+        <item quantity="other">%d日</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="other">%d分</item>
+    </plurals>
+</resources>

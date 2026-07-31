@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Codex 리셋 위젯</string>
+    <string name="widget_description">Codex Runway 리셋 신호를 30분마다 확인하고 탭하여 즉시 새로고침합니다</string>
+    <string name="widget_refresh">↻ 새로고침</string>
+    <string name="main_description">홈 화면 위젯은 Codex Runway 공개 JSON을 30분마다 읽습니다. 새로고침을 누르면 즉시 업데이트하며, 오프라인에서도 마지막 성공 결과를 유지합니다.</string>
+    <string name="add_to_home">홈 화면에 추가</string>
+    <string name="refresh_all_widgets">모든 위젯 지금 새로고침</string>
+    <string name="refresh_requested">새로고침을 요청했습니다</string>
+    <string name="open_source_site">데이터 소스 사이트 열기</string>
+    <string name="main_note">데이터는 비공식 커뮤니티 사이트의 참고 신호입니다. Android 절전 정책으로 자동 새로고침이 지연될 수 있습니다.</string>
+    <string name="pin_manual_legacy">홈 화면 빈 공간을 길게 누른 뒤 위젯 목록에서 추가하세요.</string>
+    <string name="pin_not_supported">이 런처는 자동 추가를 지원하지 않습니다. 위젯 목록에서 수동으로 추가하세요.</string>
+    <string name="pin_request_failed">위젯 추가 화면을 열 수 없습니다. 위젯 목록에서 수동으로 추가하세요.</string>
+    <string name="status_source_connection_failed">데이터 소스 연결 실패</string>
+    <string name="status_no_data">아직 데이터 없음</string>
+    <string name="placeholder_value">--</string>
+    <string name="detail_unofficial_signal">비공식 Codex Runway 공개 신호</string>
+    <string name="footer_refresh_failed_tap">새로고침 실패 · 탭하여 재시도</string>
+    <string name="footer_tap_to_fetch">새로고침을 눌러 데이터 받기</string>
+    <string name="status_source_abnormal">모니터링 소스 이상</string>
+    <string name="primary_data_delayed">데이터가 지연될 수 있음</string>
+    <string name="detail_open_site_to_verify">위젯을 눌러 원본 사이트에서 확인</string>
+    <string name="status_reset_scheduled">리셋 예정</string>
+    <string name="detail_local_time">%1$s · 현지 시간</string>
+    <string name="status_waiting_confirmation">리셋 확인 대기</string>
+    <string name="primary_scheduled_time_reached">예정 시간이 지남</string>
+    <string name="detail_no_completion_signal">%1$s · 완료 신호 없음</string>
+    <string name="status_reset_today">오늘 리셋 완료</string>
+    <string name="detail_confirmed_local_time">공개 신호 확인됨 · 현지 시간</string>
+    <string name="status_limit_increase">한도 증가 신호</string>
+    <string name="primary_not_reset">리셋 아님</string>
+    <string name="detail_published_at">%1$s 게시</string>
+    <string name="detail_latest_signal">최근 신호 %1$s</string>
+    <string name="detail_no_public_signal">모니터링 기간 내 공개 신호 없음</string>
+    <string name="status_no_new_reset">새 리셋 신호 없음</string>
+    <string name="primary_keep_watching">계속 확인</string>
+    <string name="status_parse_failed">데이터 분석 실패</string>
+    <string name="primary_tap_to_retry">탭하여 재시도</string>
+    <string name="detail_api_may_have_changed">API 형식이 변경되었을 수 있음</string>
+    <string name="footer_last_fetch">마지막 수신 %1$s</string>
+    <string name="footer_no_cache">캐시 데이터 없음</string>
+    <string name="footer_refresh_failed_last_success">새로고침 실패 · 마지막 성공 %1$s</string>
+    <string name="footer_auto_refresh">30분마다 자동 새로고침</string>
+    <string name="footer_source_update">소스 업데이트 %1$s · 30분마다</string>
+    <string name="footer_source_update_stale">소스 업데이트 %1$s · 오래된 데이터일 수 있음</string>
+    <string name="footer_refreshing">새로고침 중…</string>
+    <string name="countdown_imminent">곧 시작</string>
+    <string name="countdown_two_units">%1$s %2$s</string>
+    <string name="widget_status_placeholder">신호 읽는 중</string>
+    <string name="widget_detail_placeholder">공개 데이터 대기 중</string>
+    <string name="widget_footer_placeholder">30분마다 자동 새로고침</string>
+    <plurals name="unit_day">
+        <item quantity="other">%d일</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="other">%d시간</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="other">%d분</item>
+    </plurals>
+</resources>
